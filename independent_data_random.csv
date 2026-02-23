@@ -1,0 +1,55 @@
+﻿Image_ID,Hypothesis,Label
+motorbike,A motorcycle is parked near a yellow wall.,entailment
+motorbike,The image shows a bicycle leaning against a red wall.,contradiction
+motorbike,The vehicle in the picture has two wheels.,entailment
+house,A large stone house sits among autumn-colored bushes.,entailment
+house,The image shows a skyscraper in a busy city.,contradiction
+house,The building in the image appears to be a cottage by nature.,entailment
+glacier,A frozen landscape with blue ice and snow is visible.,entailment
+glacier,The scene shows a sandy desert under the sun.,contradiction
+glacier,There are mountains in the background.,entailment
+fruit,A red apple is hanging from a tree branch.,entailment
+fruit,The image shows a sliced watermelon on a table.,contradiction
+fruit,The apple is growing outdoors among green leaves.,entailment
+forest,Tall evergreen trees are covered in mist.,entailment
+forest,The image shows a dry desert with cacti.,contradiction
+forest,There is fog rising above the forest.,entailment
+flower,A single white flower with a yellow center stands against a blurred background.,entailment
+flower,The picture shows a bouquet of red roses.,contradiction
+flower,The flower is in focus while the background is blurry.,entailment
+fish,A colorful fish with orange and white patterns swims underwater.,entailment
+fish,The image shows a bird flying over a lake.,contradiction
+fish,The animal has fins and is surrounded by water.,entailment
+dog,A small brown and white dog looks directly at the camera.,entailment
+dog,The picture shows a black cat sleeping.,contradiction
+dog,The dog’s fur is mostly white with patches of brown.,entailment
+cat,A gray tabby cat stands on a wooden fence.,entailment
+cat,The image shows a horse grazing in a field.,contradiction
+cat,The cat has green eyes and is looking forward.,entailment
+car,A vintage blue car is parked in a lot near buildings.,entailment
+car,The image shows a modern electric scooter.,contradiction
+car,The vehicle has a shiny blue exterior.,entailment
+dandelion,A dandelion puff is standing on green grass.,entailment
+dandelion,The picture shows a cactus in the desert.,contradiction
+dandelion,The plant has white fluffy seeds ready to fly.,entailment
+rose,A pink rose is in bloom with green leaves around it.,entailment
+rose,The image shows a sunflower facing the sun.,contradiction
+rose,The flower petals are layered and pink in color.,entailment
+sunflower,A bright yellow sunflower with an orange center faces the sun.,entailment
+sunflower,The image shows a purple tulip in a garden.,contradiction
+sunflower,The flower has yellow petals and a dark center.,entailment
+tulip,A single pink and orange tulip is in focus with blurred flowers behind.,entailment
+tulip,The image shows a bunch of daisies in a vase.,contradiction
+tulip,The flower is a tulip standing upright outdoors.,entailment
+street,A long empty road stretches into the distance under a blue sky.,entailment
+street,The image shows a crowded marketplace with people.,contradiction
+street,There is a yellow line running down the middle of the road.,entailment
+sea,A large ocean wave is curling with white foam.,entailment
+sea,The picture shows a mountain with snow peaks.,contradiction
+sea,The image captures the power of the sea during a wave crash.,entailment
+person,A woman in a light dress poses indoors with soft lighting.,entailment
+person,The image shows a man wearing a suit and tie.,contradiction
+person,The person is leaning on a surface while looking at the camera.,entailment
+mountain,A tall mountain peak with snow patches rises above green valleys.,entailment
+mountain,The image shows a sandy beach under the sun.,contradiction
+mountain,There are snow-covered areas near the mountain top.,entailment
